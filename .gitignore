@@ -1,0 +1,22 @@
+# PyCharm, IntelliJ IDEA IDE 설정 파일
+.idea/
+*.iml
+
+# Python 컴파일 캐시 파일
+__pycache__/
+*.py[cod]
+
+# Python 가상환경 폴더
+.venv/
+venv/
+env/
+ENV/
+
+# MacOS 임시 파일
+.DS_Store
+
+# SQLite DB 파일 (필요 없으면 제외)
+*.sqlite3
+
+# 로그 파일
+*.log
